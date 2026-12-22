@@ -4,26 +4,22 @@
 
 ## Em São Luís, azulejos formam uma fachada. Aqui, formam uma rede.
 
-A **Azulejo Lab** é uma empresa de **automação, IoT e robótica** baseada em São Luís (MA). Nosso foco principal são projetos de **automação de ambientes** sobre uma base modular de hardware e firmware em rede mesh (rede em malha onde os módulos se comunicam entre si).
+A **Azulejo Lab** desenvolve soluções de **automação e IoT** em **São Luís (MA)**. Projetamos hardware e firmware modulares em rede mesh (rede em malha onde os dispositivos se comunicam entre si) para monitorar, conectar e automatizar ambientes reais.
 
-Neste momento, estamos em fase de prototipagem, preparação de projetos-piloto em campo e construção do nosso portfólio técnico.
+### O que fazemos
 
-### O que construímos
-
-| Frente | Papel | Estágio atual |
-|---|---|---|
-| **Automação de ambientes (carro-chefe)** | Catálogo modular de soluções de automação e eletrônica embarcada para prédios e operações reais. | Prototipagem, pilotos em campo e construção de portfólio |
-| **Kits educacionais (braço derivado)** | Projetos de robótica e IoT adaptados da mesma base de hardware e firmware, com roteiros passo a passo para escolas públicas e parceiros de ensino. | Derivação a partir do catálogo de automação |
+- **Automação de ambientes:** controle e gestão inteligente de equipamentos e rotinas prediais.
+- **Monitoramento e telemetria:** coleta de dados em tempo real sobre módulos conectados em rede mesh.
+- **Hardware e firmware modulares:** eletrônica embarcada projetada para operar com confiabilidade e fácil manutenção.
 
 ### Como trabalhamos
 
 - **Modularidade em rede:** cada módulo resolve uma parte do ambiente e ganha força conectado aos demais.
-- **Raiz local com rigor de engenharia:** tecnologia projetada e prototipada no Maranhão, documentada com clareza.
-- **Evidência antes da promessa:** cada solução passa por piloto com critério de sucesso medido antes de virar afirmação.
-- **Tecnologia que forma e inclui:** o mesmo conhecimento aplicado em automação real abre caminho para oficinas e kits escolares.
+- **Raiz local com rigor de engenharia:** tecnologia concebida no Maranhão, documentada com clareza.
+- **Evidência antes da promessa:** validamos cada solução com critérios objetivos de funcionamento em campo.
 
 ### Contato
 
-Quer avaliar um projeto-piloto de automação no seu ambiente, propor parceria em edital ou conversar sobre kits para sua turma? Envie sua mensagem para **[azulejolab1@gmail.com](mailto:azulejolab1@gmail.com)** e alinhamos uma conversa técnica com a equipe.
+Quer conversar sobre uma solução de automação ou projeto em IoT para o seu ambiente? Envie uma mensagem para **[azulejolab1@gmail.com](mailto:azulejolab1@gmail.com)** e agendamos uma conversa técnica com a equipe.
 
-*São Luís, MA, Brasil · Projetar. Conectar. Ensinar.*
+*São Luís, MA, Brasil · Azulejo Lab*
